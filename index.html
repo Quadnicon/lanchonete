@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<!-- Define que o documento é HTML5 -->
+<html lang="pt-br">
+<!-- Define o idioma da página como português do Brasil -->
+<head>
+  <meta charset="UTF-8">
+  <!-- Define a codificação de caracteres como UTF-8 (suporta acentos) -->
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Torna a página responsiva em dispositivos móveis -->
+
+  <title>Lanchonete Explosiva</title>
+  <!-- Título que aparece na aba do navegador -->
+
+  <!-- Importa duas fontes do Google Fonts: Bangers (estilo quadrinhos) e Roboto (moderna) -->
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Roboto&display=swap" rel="stylesheet">
+
+  <style>
+    /* Estilos gerais da página */
+    body {
+      margin: 0; /* Remove margens padrão */
+      font-family: 'Roboto', sans-serif; /* Define a fonte principal */
+      background: linear-gradient(45deg, #ff0066, #ffcc00); /* Fundo com gradiente vibrante */
+      color: #fff; /* Cor do texto padrão: branco */
+    }
+
+    /* Estilo do cabeçalho */
+    header {
+      background-color: #ff3300; /* Fundo vermelho vibrante */
+      padding: 20px; /* Espaçamento interno */
+      text-align: center; /* Centraliza o texto */
+      font-family: 'Bangers', cursive; /* Fonte estilizada para o título */
+      font-size: 3em; /* Tamanho grande para chamar atenção */
+      color: #fff; /* Texto branco */
+      text-shadow: 2px 2px #000; /* Sombra preta no texto para destaque */
+    }
+
+    /* Estilo do menu de navegação */
+    nav {
+      background-color: #ff6600; /* Fundo laranja */
+      display: flex; /* Layout em linha */
+      justify-content: center; /* Centraliza os itens */
+      gap: 30px; /* Espaço entre os links */
+      padding: 15px; /* Espaçamento interno */
+      font-weight: bold; /* Texto em negrito */
+    }
+
+    nav a {
+      color: #fff; /* Links em branco */
+      text-decoration: none; /* Remove sublinhado */
+      font-size: 1.2em; /* Tamanho do texto dos links */
+      transition: transform 0.2s; /* Animação suave ao passar o mouse */
+    }
+
+    nav a:hover {
+      transform: scale(1.1); /* Aumenta o link ao passar o mouse */
+    }
+
+    /* Seção de destaque (hero) */
+    .hero {
+      text-align: center; /* Centraliza o conteúdo */
+      padding: 50px 20px; /* Espaçamento interno */
+      background-color: rgba(0,0,0,0.2); /* Fundo semi-transparente escuro */
+    }
+
+    .hero h2 {
+      font-size: 2.5em; /* Título grande */
+      margin-bottom: 20px; /* Espaço abaixo do título */
+    }
+
+    .hero p {
+      font-size: 1.2em; /* Texto maior para destaque */
+      max-width: 600px; /* Limita a largura do parágrafo */
+      margin: auto; /* Centraliza horizontalmente */
+    }
+
+    /* Container dos cards de produtos */
+    .card-container {
+      display: flex; /* Layout em linha */
+      flex-wrap: wrap; /* Permite quebra de linha em telas menores */
+      justify-content: center; /* Centraliza os cards */
+      gap: 20px; /* Espaço entre os cards */
+      padding: 40px 20px; /* Espaçamento interno */
+    }
+
+    /* Estilo de cada card individual */
+    .card {
+      background-color: #fff; /* Fundo branco */
+      color: #000; /* Texto preto */
+      border-radius: 10px; /* Cantos arredondados */
+      width: 250px; /* Largura fixa */
+      padding: 20px; /* Espaçamento interno */
+      box-shadow: 0 0 10px #000; /* Sombra para destacar */
+      text-align: center; /* Centraliza o conteúdo */
+    }
+
+    .card img {
+      width: 100%; /* Imagem ocupa toda a largura do card */
+      border-radius: 10px; /* Cantos arredondados na imagem */
+    }
+
+    .card h3 {
+      margin: 15px 0 10px; /* Espaçamento acima e abaixo do título */
+      font-size: 1.5em; /* Tamanho do título do card */
+    }
+
+    .card p {
+      font-size: 1em; /* Tamanho padrão do texto */
+    }
+
+    /* Rodapé da página */
+    footer {
+      background-color: #ff3300; /* Fundo vermelho */
+      text-align: center; /* Centraliza o texto */
+      padding: 20px; /* Espaçamento interno */
+      font-size: 1em; /* Tamanho do texto */
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Cabeçalho principal -->
+  <header>
+    Lanchonete Explosiva 🍟🔥
+  </header>
+
+  <!-- Menu de navegação -->
+  <nav>
+    <a href="#">Início</a>
+    <a href="#">Cardápio</a>
+    <a href="#">Promoções</a>
+    <a href="#">Contato</a>
+  </nav>
+
+  <!-- Seção de destaque com slogan -->
+  <section class="hero">
+    <h2>Sabores que Explodem na Boca!</h2>
+    <p>Descubra os lanches mais insanos da cidade. Ingredientes frescos, combinações ousadas e aquele tempero secreto que só a gente tem.</p>
+  </section>
+
+  <!-- Cards dos produtos -->
+  <section class="card-container">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1550547660-d9450f859349" alt="Hambúrguer">
+      <h3>Big Explosivo</h3>
+      <p>Hambúrguer duplo com cheddar, bacon crocante e molho especial.</p>
+    </div>
+    <div class="card">
+      <img src="sddefault.jpg" alt="Batata Frita">
+      <h3>Batata Turbo</h3>
+      <p>Batatas rústicas com páprica, queijo derretido e toque de alho.</p>
+    </div>
+    <div class="card">
+      <img src="milkshake.png" alt="Milkshake">
+      <h3>Milkshake Monstro</h3>
+      <p>Chocolate, chantilly, granulado e uma explosão de sabor.</p>
+    </div>
+  </section>
+
+  <!-- Rodapé com direitos autorais -->
+  <footer>
+    © 2025 Lanchonete Explosiva — Todos os direitos reservados
+  </footer>
+
+</body>
+</html>
